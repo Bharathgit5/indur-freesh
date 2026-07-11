@@ -13,6 +13,6 @@
       "919876543210"
    ============================================================ */
 
-export const GOOGLE_SCRIPT_URL = 'PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE'
-export const WHATSAPP_NUMBER = 'PASTE_YOUR_WHATSAPP_NUMBER_HERE' // e.g. 919876543210
+export const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw2DqMJI8jFNZlku8JwU-rcgHlcReOK8kzT-oPgedeYJOqN_6UXdkA1Dn8qrnE0IlHi/exec'
+export const WHATSAPP_NUMBER = '8639954433' // e.g. 919876543210
 export const BRAND_NAME = 'Indur Freesh'
